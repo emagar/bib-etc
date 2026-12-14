@@ -24,6 +24,9 @@
 - Tony Caballero y Mónica
 - Claclis
 - Axel y Melanie
+* Huerto y jardín
+** Info sobre jitomates
+https://hydroenv.com.mx/produccion-de-jitomate-guia-practica-para-huerta-campo-abierto-cultivo-protegido-e-hidroponia/
 * Märklin
 - https://www.marklin-users.net/forum/posts/t40881-Z-scale-general-questions
 - Un usuario del foro:
@@ -72,36 +75,6 @@ Una donación para mi hermana Val y para mí es una alternativa. ¿Qué otras ha
 
 Ya tenemos firma en las cuentas de mi mamá. ¿Se necesita un acto jurídico extra para formalizar la co-propiedad?
 ** Cita lic. Ana Luisa Melo <2023-06-19 Mon>
-* Apuntes llamada SNI <2023-06-12 Mon>
-** DONE Pensar fuera de la caja. ¿Queremos mantener el SQ? Postura poco convencional: 
-   CLOSED: [2023-06-12 Mon 12:27]
-1. Desde ITAM queja contra SNI/Conacyt ha sido constante
-2. Y con toda la razón: funciona muy mal.
-   - Criterios de evaluación arbitrarios/kafkianos
-   - Comités dominados por la UNAM, se sirven con cuchara grande
-   - Inconstancia e incertidumbre desde siempre
-   - Resultado: escasos incentivos para la investigación de impacto
-3. Hoy estamos en el peor de los mundos: ITAM paga el estímulo, los burócratas deciden cómo nos evalúan, recibimos 2/3
-4. Estamos ante oportunidad de reflexionar sobre el modo de usar esos recursos de manera más inteligente y que reditúen mejor. En vez de ampararnos.
-5. Espero que la inercia de los intereses creados no dicte la agenda.
-** DONE Esbozo de asignación de fondos intra ITAM
-   CLOSED: [2023-06-13 Tue 12:57]
-- Difícil imaginar que habrá una coyuntura más propicia para cambiar algo que no funciona
-- Inercias formidables:
-  - vested interests, quienes reciben fondos SNI hoy
-  - entre nuestras corcholatas para rector: Arturo no ha querido tocar esto en décadas, mostrar reformismo podría arruinarles la sucesión a la terna
-- Sistema distinto al SNI, más flexible, con énfasis en resultados. No mero sobresueldo (ése debería pagarlo ITAM sin condiciones si quiere buenos investigadores), también lana para proyectos, para comprar tus horas de clase, para contratar servicios por fuera.
-- Matching funds.
-- FIMPES necesita más al itam que vive versa. Ideemos y adoptemos el esquema post-sni que nos convenga. Luego veremos si es escalable para las demás unversidades privadas. Con FIMPES podemos cooperar en otras áreas, no en fingir que interesa la investigación pero no quieres pagarla.
-- ¿Cómo asignan recursos de investigación en R1s? En fundaciones? Sospecho que suele ser por comisiones que reciben recomendación de un cuerpo administrativo que filtra proyectos.
-- Sospecho que el éxito depende de un nuevo reglamento de personal itam, que limita la flexibilidad.
-- La disfuncionalidad de CONACYT/SNI no es nueva, escucho quejas razonables del ITAM desde 2002: 
-  - Criterios de evaluación arbitrarios/kafkianos
-  - Comités dominados por la UNAM, se sirven con cuchara grande
-  - Métrica de 'productividad' permite acumular puntos con productos de nulo/dudoso valor científico (por lo menos en área de ciencias sociales, pero sospecho que el problema es general)... quisiera ver ese estudio que correlacione h-index con nivel SNI (incluyendo nivel cero)
-  - Inconstancia en la política pública ha generado incertidumbre desde mucho antes que 2018
-- Si ganamos el amparo permaneceremos en el peor de los mundos: ITAM paga el estímulo, los burócratas deciden cómo nos evalúan, recibimos 2/3 solamente.
-- Estamos ante oportunidad de reflexionar sobre el modo de usar esos recursos de manera más inteligente y que reditúen mejor. ¿Cómo conseguir que la inercia de los intereses creados no frene este cambio consecuente?
 * ToDo general
 ** TODO Buscar chamba post-itam
 ** TODO Cómo se mete una slide en un itemize de presentación LaTeX (digresión que regrese al siguiente item)
@@ -228,15 +201,6 @@ Quisiera
    
 ** TODO Facebook survey
    
-* Reforma electoral AMLO 2022
-1) 500 -> 300 diputados y 128 -> 96 senadores
-2) Ambas cámaras electas por RP con listas cerradas estatales
-3) máx 9 regidores y máx 45 diputados locales
-4) 40 -> 33% para consulta vinculante
-5) Voto electrónico
-6) Financiamiento público sólo para campañas
-7) 11 -> 7 Consejo General
-8) Propuestos por 3 poderes, elección popular
 * Pendientes recurrentes
 ** Clases del semestre
 # *** ElecPúb3 <2020-08-05 Wed 16:00-17:30 +1w +2w +3w +4w +5w +6w +7w +8w +9w +10w +11w +12w +13w +14w +15w +16w>
@@ -727,19 +691,19 @@ San Diego, CA 92113
 PHONE (800) 292-6353
 EMAIL hello@wrensilva.com
 wrensilva.com
-*** Calendrier LFM 2025-26
-Rentrée le       <2025-09-01 Mon>
-Grito            <2025-09-16 Tue>
-Vacances automne <2025-10-22 Wed>--<2025-11-02 Sun>
-AnivRev          <2025-11-17 Mon>
-Vacances noël    <2025-12-17 Wed>--<2026-01-04 Sun>
-CPEUM            <2026-02-02 Mon>
-Vacances hiver   <2026-02-14 Sat>--<2026-02-22 Sun>
-Bomberito        <2026-03-16 Mon>
-Pâques           <2026-03-28 Sat>--<2026-04-12 Sun>
-Trabajo          <2026-05-01 Fri>
-Vacances mai     <2026-05-23 Sat>--<2026-05-31 Sun>
-Sortie le        <2026-07-03 Fri>
+*** Calendrier LFM 2026-27
+Rentrée le       <2025-09-02 Tue>
+Grito            <2026-09-16 Wed>
+Vacances automne <2026-10-21 Wed>--<2026-11-02 Mon>
+AnivRev          <2026-11-16 Mon>
+Vacances noël    <2026-12-19 Sat>--<2027-01-06 Wed>
+CPEUM            <2027-02-02 Tue>
+Vacances hiver   <2027-02-13 Sat>--<2027-02-21 Sun>
+Bomberito        <2027-03-15 Mon>
+Pâques           <2027-03-20 Sat>--<2027-04-04 Sun>
+# Trabajo          <2027-05-01 Sat>
+Vacances mai     <2027-05-15 Sat>--<2027-05-23 Sun>
+Sortie le        <2027-07-02 Fri>
 *** Vacaciones ITAM otoño 2025
 Independencia <2025-09-15 Mon>--<2025-09-16 Tue>
 Muertos <2025-11-03 Mon>
@@ -756,6 +720,13 @@ Revolución <2025-11-17 Mon>
 - [[https://mexico.pochteca.net/conoce-que-es-la-sosa-caustica-y-para-que-sirve/][Pochteca vende al mayoreo]]
 - [[https://listado.mercadolibre.com.mx/sosa-caustica][Mercado libre]]
 - [[https://fr.wikihow.com/fabriquer-de-la-soude][Soude de potassium maison]] (marche pour savon liquide)
+**** Découpage
+| Format                       | Dimensions       | Poids final (après cure) | Usage idéal                                             |
+|------------------------------+------------------+--------------------------+---------------------------------------------------------|
+| Savon d'invité / échantillon | 5 × 5 × 1,5 cm   | 30 à 40 g                | Lavabo d'amis, voyage ou coffrets découverte.           |
+| Savon standard (barre)       | 7,5 × 5 × 2,5 cm | 90 à 100 g               | Usage quotidien (corps et mains), prise en main facile. |
+| Savon carré épais            | 6 × 6 × 3 cm     | 100 à 110 g              | Style traditionnel (type savon d'Alep ou de Marseille). |
+| Gros bloc familial           | 8 × 6 × 3,5 cm   | 150 à 170 g              | Douche longue durée, très économique.                   |
 * Libros leídos
 ** LEÏLA SLIMANI Chanson Douce  <2017-08-26 Sat>
 ** MAALOUF Les Désorientés <2017-09-26 Tue>
@@ -819,6 +790,30 @@ Revolución <2025-11-17 Mon>
 ** COOPER The Last of the Mohicans <2025-12-20 Sat>
 ** MELVILLE Benito Cereno <2026-02-03 Tue>
 ** NOREK Les guerriers de l'hiver <2026-03-01 Sun>
+** GANTUS La política del siglo XIX mexicano <2026-03-31 Tue>
+** IBARGÜENGOITIA Los relámpagos de agosto <2026-04-10 Fri>
+** RIVERO GARZA Ningún reloj cuenta esto <2026-04-25 Sat>
+** DE LUCA Le poids du papillon <2026-05-07 Thu>
+** BASS The Secret World of Walter Anderson <2026-05-15 Fri>
+** SAINT-EXUPÉRY Courrier sud <2026-06-14 Sun>
+** CARRÈRE D'autres vies que la mienne <2026-07-16 Thu>
+** MONTGOMERY The Soul of an Octupus <2026-07-28 Tue>
+** LOWRY Under the Volcano <2026-08-05 Wed>
+** COCTEAU La machine infernale <2026-08-08 Sat>
+* Películas vistas (las relevantes)
+** AYER Fury (2014) <2026-05-06 Wed> tv
+** VAN HEIJNINGEN The Forgotten Battle (2020) <2026-05-08 Fri> tv
+** FORD The Last Hurrah (1958) <2026-05-11 Mon> tv
+** SKJOLDBJAERG Narvik (2022) <2026-05-11 Mon> tv
+** NOLAN Batman Begins (2005) <2026-06-09 Tue> tv
+** NOLAN The Dark Knight (2008) tv
+** FOSTER A Man Called Otto (2022) <2026-07-14 Tue> tv
+** SCOTT Blade Runner (1982) <2026-07-15 Wed> tv
+** TORNATORE Nuovo Cinema Paradiso (1988) <2026-07-15 Wed> tv
+** NOLAN The Odissey (2026) <2026-07-16 Thu>
+** DAYTON/FARIS Little Miss Sunshine (2006) <2026-07-26 Sun> tv
+** MELFI The Starling (2001) <2026-08-04 Tue> tv
+** HILL The Sting (1973) <2026-08-15 Sat> tv
 * Info Cancún
 ** [[https://www.youtube.com/watch?v=HfY71R1U4_Q][Operación del filtro de alberca]]
 ** Piscina nueva tiene ~4500 litros de agua 4.5m de diámetro y 90cm de profundidad
@@ -1999,6 +1994,37 @@ Hola Alejandro, escribo para pedirte un título o tema de lo que presentarás en
 * DONE Inventario compras Ensenada updated
   CLOSED: [2023-03-13 Mon 11:21]
 ** Mucho lo pasé a formato excel: mudanza.ods
+* DONE Apuntes llamada SNI <2023-06-12 Mon>
+  CLOSED: [2026-04-21 Tue 14:28]
+** DONE Pensar fuera de la caja. ¿Queremos mantener el SQ? Postura poco convencional: 
+   CLOSED: [2023-06-12 Mon 12:27]
+1. Desde ITAM queja contra SNI/Conacyt ha sido constante
+2. Y con toda la razón: funciona muy mal.
+   - Criterios de evaluación arbitrarios/kafkianos
+   - Comités dominados por la UNAM, se sirven con cuchara grande
+   - Inconstancia e incertidumbre desde siempre
+   - Resultado: escasos incentivos para la investigación de impacto
+3. Hoy estamos en el peor de los mundos: ITAM paga el estímulo, los burócratas deciden cómo nos evalúan, recibimos 2/3
+4. Estamos ante oportunidad de reflexionar sobre el modo de usar esos recursos de manera más inteligente y que reditúen mejor. En vez de ampararnos.
+5. Espero que la inercia de los intereses creados no dicte la agenda.
+** DONE Esbozo de asignación de fondos intra ITAM
+   CLOSED: [2023-06-13 Tue 12:57]
+- Difícil imaginar que habrá una coyuntura más propicia para cambiar algo que no funciona
+- Inercias formidables:
+  - vested interests, quienes reciben fondos SNI hoy
+  - entre nuestras corcholatas para rector: Arturo no ha querido tocar esto en décadas, mostrar reformismo podría arruinarles la sucesión a la terna
+- Sistema distinto al SNI, más flexible, con énfasis en resultados. No mero sobresueldo (ése debería pagarlo ITAM sin condiciones si quiere buenos investigadores), también lana para proyectos, para comprar tus horas de clase, para contratar servicios por fuera.
+- Matching funds.
+- FIMPES necesita más al itam que vive versa. Ideemos y adoptemos el esquema post-sni que nos convenga. Luego veremos si es escalable para las demás unversidades privadas. Con FIMPES podemos cooperar en otras áreas, no en fingir que interesa la investigación pero no quieres pagarla.
+- ¿Cómo asignan recursos de investigación en R1s? En fundaciones? Sospecho que suele ser por comisiones que reciben recomendación de un cuerpo administrativo que filtra proyectos.
+- Sospecho que el éxito depende de un nuevo reglamento de personal itam, que limita la flexibilidad.
+- La disfuncionalidad de CONACYT/SNI no es nueva, escucho quejas razonables del ITAM desde 2002: 
+  - Criterios de evaluación arbitrarios/kafkianos
+  - Comités dominados por la UNAM, se sirven con cuchara grande
+  - Métrica de 'productividad' permite acumular puntos con productos de nulo/dudoso valor científico (por lo menos en área de ciencias sociales, pero sospecho que el problema es general)... quisiera ver ese estudio que correlacione h-index con nivel SNI (incluyendo nivel cero)
+  - Inconstancia en la política pública ha generado incertidumbre desde mucho antes que 2018
+- Si ganamos el amparo permaneceremos en el peor de los mundos: ITAM paga el estímulo, los burócratas deciden cómo nos evalúan, recibimos 2/3 solamente.
+- Estamos ante oportunidad de reflexionar sobre el modo de usar esos recursos de manera más inteligente y que reditúen mejor. ¿Cómo conseguir que la inercia de los intereses creados no frene este cambio consecuente?
 * Latentes
 ** Hair growth (NYT https://www.nytimes.com/2022/08/18/health/minoxidil-hair-loss-pills.html)
 *** https://pubmed.ncbi.nlm.nih.gov/29231239/: Objective: To report on a case series of women with pattern hair loss (PHL) treated with once daily minoxidil 0.25 mg and spironolactone 25 mg.
